@@ -1,0 +1,9 @@
+# Uploaded user attachments
+uploads/*
+!uploads/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
